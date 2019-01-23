@@ -3,8 +3,12 @@ We want to create a Civic User Testing program for Open Maine projects where we 
 ## Recruitment
 We will be looking for creative ways to recruit users, since we don't have a budget to pay participants.
 
-1. Create a Google Form to collect contact info from potential participants.  We will track participants in the Google Sheet created by the form.
-1. Find places to post the link to the form where we are likely to find participants who match the audience a given product is designed for.  
+### Collecting a list of participants
+We will create a Google Form to collect contact info from potential participants.  We will track participants in the Google Sheet created by the form.
+
+### Finding participants
+We will find places to post the link to the form where we are likely to find participants who match the audience a given product is designed for.  
+<br>
 Some ideas:
 * Tweet from City of Portland Communication Manager.  Something along the lines of: "Have a spare 30 minutes and want to make the city of Portland better?  Sign up to participate in research studies conducted by Open Maine, a group of citizens who want to improve the city through technology."
 * Find online communities related to the products we want to test and post there.
