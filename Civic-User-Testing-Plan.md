@@ -16,6 +16,7 @@ Some ideas:
 
 ## Planning a study
 We will plan each study based on the needs of the product we're testing.
+[Sample test plan for Maine Ballot](https://github.com/OpenMaine/CivicUserTesting/wiki/Test-Plan:-Maine-Ballot)
 
 ## Conducting a study
 Studies will be conducted either in person or remotely depending on the needs of the product or recruitment method.  It might be easier to get unpaid participants to participate in remote studies because it requires a smaller time commitment, but in person can lead to richer feedback.
