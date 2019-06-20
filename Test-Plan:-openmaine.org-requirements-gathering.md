@@ -22,7 +22,7 @@ Welcome, thank you for taking the time to talk with us. We want to understand wh
 * Are there any questions that are still unanswered?
 
 Show the current Open Maine site.
-* Take a look at this site and tell me whether it answers the questions you had/have.
+* Take a look at the [Open Maine](openmaine.org) site and tell me whether it answers the questions you had/have.
 
 If there's extra time:
 * Show [Hack for LA](https://www.hackforla.org/) site and see if there are things they like or dislike about it.
